@@ -3,7 +3,7 @@
 
 I build modern, secure, and scalable applications from frontend interfaces to backend architectures and automation tools.
 
-##About Me
+About Me
 
 🏗️ I design and develop full-stack web applications
 
